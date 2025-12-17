@@ -8,7 +8,7 @@
 - Company/Team's name: Andrea Baccega/TSJam
 - Company/Team's GitHub: https://github.com/vekexasia
 - Programming language and language set: JavaScript (C)
-- Link/s to previous delivery/ies: 
+- Link/s to previous delivery/ies: https://github.com/vekexasia/tsjam-releases
 
 
 ## Documentation checklist
@@ -22,7 +22,7 @@ We declare that:
 - [x] we submitted **a clear Git history and public, credibly timestamped commits** | **code developed in private, with commit hashes placed, in a timely fashion, on a major public blockchain**.
 - [x] we used third party libraries for: **cryptographic primitives** (e.g. erasure-coding, Bandersnatch, Ed25519) | **codecs** (e.g. SCALE) | **networking** (e.g. QUIC).
   1. Bandersnatch: ark-ec-vrfs
-  2. Ed25519: sodium-native
+  2. Ed25519: ed25519-zebra
   3. Blake: blake2b-wasm
   4. Keccak: keccak-wasm
 - [ ] we provided **Gas, trie/DB, signature-verification, and availability (EC/DB) performance tests** to be run on standard hardware.
@@ -38,7 +38,7 @@ We declare that:
 
 >Please present your rationale for the completion of this milestone by connecting the deliverables and describing their purpose.
 
-I am working on TSJam for about a year now following the graypaper updates and making some [pull requests](https://github.com/gavofyork/graypaper/issues?q=state%3Aclosed%20is%3Apr%20author%3Avekexasia) to it.
+I am working on TSJam for about a 1.5y now following the graypaper updates and making some [pull requests](https://github.com/gavofyork/graypaper/issues?q=state%3Aclosed%20is%3Apr%20author%3Avekexasia) to it. 
 
 The [real repository](https://github.com/vekexasia/tsjam) will be released under the Apache Licence v2.0 and has been manually [timestamped on the polkadot blockchain using the remark extrinsic](https://polkadot.subscan.io/account/155tk9HmeJGsNZtA5LFasSCGZCdpAb2P2Gs6ej9JeP38sAww).
 
@@ -66,7 +66,7 @@ The project was developed entirely by me Andrea Baccega and it was written in Ty
 | Number	| Deliverable	| Link	 | Notes |
 |---------|-------------|--------|-------|
 |1.	      |M1 target | https://github.com/vekexasia/tsjam-releases	   |...    |
-|2.	      |Source Code	        | https://github.com/tsjam	   |requires invitaiton (comment here to request)    |
+|2.	      |Source Code	        | https://github.com/tsjam	   |requires invitation (comment here to request)    |
 |3.	      |...	        | ...	   |...    |
 |4.	      |...	        | ...	   |...    |
 |5.	      |...	        | ...	   |...    |
